@@ -5,6 +5,8 @@ from sqlalchemy import create_engine, Column, String, Integer, Float, Boolean, F
 # Importa a funcao que cria a base do banco
 from sqlalchemy.orm import declarative_base 
 
+from sqlalchemy_utils.types import ChoiceType
+
 # Cria a conexão com banco
 db =create_engine("sqlite:///database/banco.db")
 
